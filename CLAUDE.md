@@ -26,6 +26,10 @@ No em-dashes anywhere in this repo's prose (`SKILL.md` files, docs, `README.md`,
 
 ## Agent skills
 
+### Codex packaging
+
+`.codex-plugin/plugin.json` loads only `skills/engineering/` and `skills/productivity/`, matching the promoted set in the Claude manifest. `.agents/plugins/marketplace.json` exposes this checkout as `mattpocock-skills@mattpocock` for local Codex installation. Keep both host versions in sync with `node scripts/sync-plugin-version.mjs`; check with `npm run check-plugin-version`. Preserve each skill's existing `agents/openai.yaml` invocation policy.
+
 ### Triage labels
 
 Canonical names, unchanged. See `docs/agents/triage-labels.md`. Issues are judged against [`SCOPE.md`](./SCOPE.md).
