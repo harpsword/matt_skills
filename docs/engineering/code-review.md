@@ -32,6 +32,8 @@ The Spec axis needs a spec to exist and be findable. It looks in this order:
 
 Step 1 depends on the tracker doc, which [setup-matt-pocock-skills](https://aihero.dev/skills-setup-matt-pocock-skills) writes. Without it the axis still works if you hand it a path. With no spec at all, the skill skips the Spec sub-agent and the report says "no spec available" rather than inventing requirements.
 
+A review brief written by the implementer is a summary, not new authorization. The Spec axis keeps the original requirements and confirmed additions separate from implementation inferences, and checks added scope against those sources. If the original basis cannot be found, the report identifies that coverage gap.
+
 ## The two axes
 
 | | Standards | Spec |
